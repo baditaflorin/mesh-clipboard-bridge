@@ -90,8 +90,8 @@ export function Feature({ room, config }: Props) {
       <header className="clip-header">
         <h1>clipboard bridge</h1>
         <p className="clip-status">
-          {room.peerCount + 1} device{room.peerCount === 0 ? "" : "s"} · open the same URL with the
-          same room on every device, then send below
+          {room.peerCount + 1} device{room.peerCount === 0 ? "" : "s"} · tap Invite and scan the
+          code with your other device, then send below
         </p>
       </header>
 
